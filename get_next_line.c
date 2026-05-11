@@ -6,7 +6,7 @@
 /*   By: jcosta-a <jcosta-a@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/07 16:08:18 by jcosta-a          #+#    #+#             */
-/*   Updated: 2026/05/11 17:35:30 by jcosta-a         ###   ########.fr       */
+/*   Updated: 2026/05/11 19:27:40 by jcosta-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -145,9 +145,11 @@ int	main(void)
 	char	*line;
 
 	fd = open("test.txt", O_RDONLY);
+	// fd = 0; // To test stdin
 	while ((line = get_next_line(fd)) != NULL)
 	{
 		printf("%s", line);
+		// printf("%s\n", line); // To test other character
 		free(line);
 	}
 	close(fd);
