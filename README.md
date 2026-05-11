@@ -10,7 +10,7 @@ This repository contains my implementation of **get_next_line**, a project from 
 ---
 
 <details open>
-<summary><h2>Summary</h2></summary>
+<summary><h2 id="summary">Summary</h2></summary>
 
 | <a href="#description">Description</a> | <a href="#tech-stack--rules">Tech Stack & Rules</a> | <a href="#function-reference">Function Reference</a> | <a href="#instructions">Instructions</a> | <a href="#resources">Resources</a>
 
