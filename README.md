@@ -19,7 +19,7 @@ This repository contains my implementation of **get_next_line**, a project from 
 ---
 
 <details open>
-<summary><h2>Description</h2></summary>
+<summary><h2 id="description">Description</h2></summary>
 
 **get_next_line** is a function that reads and returns one line at a time from a file descriptor, including the terminating newline character `\n` when present. Repeated calls to the function allow the caller to iterate through an entire file line by line, until `NULL` is returned — either at end of file or on error.
 
@@ -56,7 +56,7 @@ The `static` variable in `get_next_line` persists between calls, carrying uncons
 ---
 
 <details open>
-<summary><h2>Tech Stack & Rules</h2></summary>
+<summary><h2 id="tech-stack--rules">Tech Stack & Rules</h2></summary>
 
 * **Language:** C
 * **Compiler:** `cc` with `-Wall -Wextra -Werror` flags
@@ -71,7 +71,7 @@ The `static` variable in `get_next_line` persists between calls, carrying uncons
 ---
 
 <details open>
-<summary><h2>Function Reference</h2></summary>
+<summary><h2 id="function-reference">Function Reference</h2></summary>
 
 ### get_next_line
 
@@ -103,7 +103,7 @@ The `static` variable in `get_next_line` persists between calls, carrying uncons
 ---
 
 <details open>
-<summary><h2>Instructions</h2></summary>
+<summary><h2 id="instructions">Instructions</h2></summary>
 
 ### Compilation
 
@@ -167,7 +167,7 @@ No newline at end
 ---
 
 <details open>
-<summary><h2>Resources</h2></summary>
+<summary><h2 id="resources">Resources</h2></summary>
 
 ### Documentation & References
 
